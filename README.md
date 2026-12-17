@@ -8,48 +8,27 @@ LinkedIn: [linkedin.com/in/rajiv-a-889696242](https://www.linkedin.com/in/rajiv-
 
 Github :  [RajivAzad (Rajiv Azad)](https://github.com/RajivAzad)
 
-I am pursuing New Zealand Diploma In Web Development ,and Design (Level 5) at Mission Ready, New Zealand. I am an Aspiring Data Analyst with strong foundational knowledge in data analysis, data visualisation, and business intelligence tools.
+Entry-level Data Analyst with hands-on learning projects across SQL, Excel, Power BI and Python. Experience in exploratory analysis, data preparation, dashboards and predictive modelling, including regression, churn prediction and ARIMA forecasting. Developing knowledge of generative AI and its applications to data analytics. Brings extensive experience in financial transaction monitoring, AML/CFT compliance, operational reporting and stakeholder communication.
+TECHNICAL SKILLS
 
-DATA ANALYTICS LEARNING PROJECTS HIGHLIGHTS
+--Analytics and BI  Excel (Pivot Tables, XLOOKUP/VLOOKUP, Power Query), SQL (joins, subqueries, aggregation), Power BI (data modelling, introductory DAX, dashboards), EDA, data cleaning, reporting and KPI analysis.
+Python and visualization  Python, Pandas, NumPy, Matplotlib, Seaborn and scikit-learn; preprocessing, correlation analysis and model evaluation.
 
-Sales Performance Dashboard (Power BI)
+--Machine learning models  Linear Regression, Logistic Regression, Random Forest Regression and ARIMA time-series forecasting; customer churn prediction.
+Generative AI (developing knowledge)  Large language model (LLM) concepts, prompt engineering and potential uses for analytical workflows.
 
-• Created interactive dashboards to analyse sales trends , time forecasting and key performance indicators.
+--DATA ANALYTICS PROJECTS
+PYTHON DATA ANALYSIS & MACHINE LEARNING
+•	Prepared and explored datasets using Pandas and NumPy; visualized relationships and trends with Matplotlib and Seaborn.
+•	Applied Linear Regression, Logistic Regression and Random Forest Regression, including data preprocessing and model evaluation.
+•	Worked on customer churn prediction and used ARIMA for time-series trend forecasting.
 
-• Developed visual reports using charts, slicers, and filters.
+--SALES PERFORMANCE DASHBOARD | POWER BI
+•	Created interactive dashboards to explore sales trends, KPIs and time-based forecasts using charts, slicers and filters.
+•	Applied introductory DAX measures to calculate business metrics.
 
-• Applied basic DAX measures to calculate business metrics.
+--SQL DATA ANALYSIS
+•	Queried multiple tables using joins, filters, sorting, subqueries and aggregate functions to identify trends and produce reports.
 
-SQL Data Analysis Project
-
-• Extracted and analysed data using SQL queries.
-
-• Performed data filtering, sorting, aggregation, and joins across multiple tables.
-
-• Generated reports to identify trends and business insights.
-
-Excel Data Analysis Project
-
-• Cleaned and organised datasets using Excel functions and formulas.
-
-• Created Pivot Tables and charts to summarise business data.
-
-• Automated repetitive reporting tasks using advanced Excel features.
-
-Python Data Analysis Project
-
-• Worked with Python Libraries: Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn
-
-• Applied Machine Learning: Linear Regression, Logistic Regression, Random Forest Regression, Data Preprocessing, Model Evaluation, Correlation Analysis
-
-•	Predicted future trends using ARIMA model for time series forecasting 
-
-•	Predicted  Customer Churn
-
-Professional Qualification
-
-• New Zealand Diploma In Web Development And Design (Level 5), (in progress) Mission Ready, New zealand
-
-• Bachelor of Technology, Punjab Technical University, India
-
-• Diploma in Business Level-7, AWI International Group, Auckland
+--EXCEL DATA ANALYSIS
+•	Cleaned datasets, created Pivot Tables and charts, and streamlined repetitive reporting using Excel features.
