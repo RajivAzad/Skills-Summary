@@ -11,6 +11,7 @@ Github :  [RajivAzad (Rajiv Azad)](https://github.com/RajivAzad)
 Entry-level Data Analyst with hands-on project experience in SQL, Excel, Power BI, Python and machine learning. Skilled in data preparation, exploratory analysis, dashboard development, regression, binary classification and ARIMA forecasting. Familiar with Generative AI, LLM concepts and prompt engineering. Brings extensive experience in financial transaction monitoring, AML/CFT compliance, operational reporting and stakeholder communication.
 
 TECHNICAL SKILLS
+
 Analytics & BI:  Excel (Pivot Tables, XLOOKUP/VLOOKUP, Power Query), SQL (joins, subqueries, aggregation), Power BI (data modelling, introductory DAX, dashboards), KPI analysis and reporting.
 
 Python & visualisation:  Pandas, NumPy, Matplotlib, Seaborn, scikit-learn, data cleaning, preprocessing, EDA, correlation analysis and model evaluation.
